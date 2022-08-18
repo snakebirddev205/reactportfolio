@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import { Drawer, IconButton, List, ListItemButton, ListItemIcon, ListItemText } from '@mui/material';
 import MenuIcon from '@mui/icons-material/Menu';
-import ImageAvatars from '../../ImageAvatars';
+import {ImageAvatars} from '../';
 import './DrawerComp.css'
 
 // Setup NavItems

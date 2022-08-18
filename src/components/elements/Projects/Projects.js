@@ -1,5 +1,5 @@
 import React from 'react';
-import './styles/Project.css';
+import './Project.css';
 import Card from '@mui/material/Card';
 import CardHeader from '@mui/material/CardHeader';
 import CardMedia from '@mui/material/CardMedia';
@@ -10,12 +10,11 @@ import IconButton from '@mui/material/IconButton';
 import Typography from '@mui/material/Typography';
 import Link from '@mui/material/Link';
 import Tooltip from '@mui/material/Tooltip';
-import CoPresentIcon from '@mui/icons-material/CoPresent';
 import PreviewIcon from '@mui/icons-material/Preview';
 import GitHubIcon from '@mui/icons-material/GitHub';
 
 
-function Project(props) {
+function Projects(props) {
   const hasRepo = props.hasRepo
 return (
   <Card sx={{ maxWidth: 345, minWidth: 345, margin: 2 }}>
@@ -68,5 +67,5 @@ return (
 );
 }
 
-export default Project;
+export default Projects;
 

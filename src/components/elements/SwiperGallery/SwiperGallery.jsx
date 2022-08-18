@@ -1,6 +1,6 @@
 import React from "react";
 import Project from "../Projects";
-import Images from '../images/projects';
+import Images from '../../images/projects/';
 // Import Swiper React components
 import { Swiper, SwiperSlide } from "swiper/react";
 

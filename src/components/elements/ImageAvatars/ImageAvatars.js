@@ -1,7 +1,7 @@
 import * as React from 'react';
 import Avatar from '@mui/material/Avatar';
 import Stack from '@mui/material/Stack';
-import image from './images/dennis.jpg'
+import image from '../../images/dennis.jpg'
 
 export default function ImageAvatars() {
     return (
